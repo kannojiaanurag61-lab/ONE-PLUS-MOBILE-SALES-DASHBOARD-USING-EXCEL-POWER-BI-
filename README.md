@@ -75,4 +75,3 @@ The PDF report covers these areas in sections: Executive Summary, Sales Trend, G
 - Analyse revenue by customer age group
 - Investigate why Delhi and Mumbai account for over 40% of sales
 - Compare average selling price and ratings per model
-- 
